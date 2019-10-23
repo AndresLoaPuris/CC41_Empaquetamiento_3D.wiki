@@ -17,5 +17,5 @@ Como se ha mencionado anteriormente el problema de empaquetamiento es un problem
  
  - Algoritmo de Búsqueda Tabú
  **Pisinger**  propone un algoritmo para el problema de carga de contenedores único basado en el problema de la  mochila. El algoritmo se basa en la estrategia de construcción de muros, donde cada pared se compone de pilas verticales y horizontales, que se encuentran resolviendo los problemas de la mochila asociados [17]. Una heurística de búsqueda de árbol se aplica para decidir la profundidad de las paredes, para reducir la complejidad del problema, sólo los nodos más prometedores se mantienen en cada uno de profundidades del árbol. Las  profundidades de la pared y el ancho de la pila se clasifican teniendo en cuenta las dimensiones de las cajas que aún no han sido empacadas.
-#Bibliografia
+# Bibliografia
 Nataly Bañol Arias, Alejandra Tabares Pozos y Eliana M. Toro Ocampo, "Estudio del problema de corte y empaquetamiento aplicado en una empresa de distribución" Universidad Tecnológica de Pereira,2012 pp 71-80
