@@ -1,5 +1,4 @@
-PROCEDURE Algorithm (shapes : ARRAY);
-BEGIN
+### PROCEDURE Algorithm ( shapes : ARRAY );
 
     solutions : ARRAY
     SORT(shape[VOLUMEN], ASCENDENTE )
@@ -45,4 +44,4 @@ BEGIN
 
     RETURN solutions
 
-END Algorithm
+### END Algorithm
