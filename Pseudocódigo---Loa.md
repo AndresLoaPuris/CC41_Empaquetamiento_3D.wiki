@@ -9,7 +9,7 @@
 
     solutions.APPEND(shapes[0])
 
-    FOR index TO (1,len(shapes)) DO
+    FOR index TO (1, SIZE(shapes)) DO
         candidates : ARRAY
         FOR solution IN solutions DO
             FOR  status TO (3) DO
@@ -32,6 +32,7 @@
                 END
 
                 is_Collision(shapes[index], candidates, solutions)
+
             END
         
         END
