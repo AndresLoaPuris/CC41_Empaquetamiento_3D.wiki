@@ -1,16 +1,19 @@
-### PROCEDURE Algorithm ( shapes : ARRAY );
-
+### PROCEDURE Algorithm ( shapes : ARRAY , high : NUMBER, wide : NUMBER, extensive : NUMBER);
     solutions : ARRAY
-    SORT(shape[VOLUMEN], ASCENDENTE )
+    otherSolution : ARRAY
+    SORT(shape[VOLUMEN], DESCENDENTE )
 
     FOR index TO (4,7) DO
         shapes[0][index] = 0
     END
 
-    solutions.APPEND(shapes[0])
-
     FOR index TO (1, SIZE(shapes)) DO
         candidates : ARRAY
+
+        IF SIZE(solutions) == 0 THEN
+            is_Collision(shapes[index], candidates, solutions, high, wide, extensive)
+        END
+
         FOR solution IN solutions DO
             FOR  status TO (3) DO
                 IF (status == 0) THEN
@@ -31,18 +34,22 @@
                     shapes[index][Z] = solution[Z] + solution[ALTO]
                 END
 
-                is_Collision(shapes[index], candidates, solutions)
+                is_Collision(shapes[index], candidates, solutions,  high, wide, extensive)
 
             END
         
         END
 
-        IF SIZE(candidates) > 0:
+        IF SIZE(candidates) > 0 THEN
             SORT(candidates[VOLUMEN], ASCENDENTE )
-            solutions.APPEND(candidates[0])
+
+            IF candidates[0][VOLUMEN] == INF THEN
+                otherSolution.APPEND(candidates[0])
+            ELSE
+                solutions.APPEND(candidates[0])
+            END    
 	    END
     END
 
-    RETURN solutions
-
+    RETURN solutions , otherSolution
 ### END Algorithm
