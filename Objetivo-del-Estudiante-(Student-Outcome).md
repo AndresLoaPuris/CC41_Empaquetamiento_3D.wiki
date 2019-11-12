@@ -1,4 +1,7 @@
 ## Student Outcome
+En la realización de este presente proyecto hemos puesto en habilidad la competencia **ABET – EAC - Student Outcome 4:** La capacidad de reconocer responsabilidades éticas y profesionales en situaciones de ingeniería y hacer juicios informados, que deben considerar el impacto de las soluciones de ingeniería en contextos globales,
+económicos, ambientales y sociales.
+
 Las empresas dedicadas a la logística comúnmente afrontan situaciones de empaquetamiento en tres dimensiones, por el cual se diseñaron algoritmos tomando en cuenta el tiempo de respuesta y el espacio de memoria. Para que estas empresas al momento de llenar contenedores, camiones, barco y/o aviones de carga, deseen hacer la menor cantidad de viajes posibles por ende deben asegurarse de enviar la mayor cantidad de elementos en cada transporte que realizan.
 
 Por ello, el algoritmo realizado es capaz de brindar una solución óptima como por ejemplo para el Algoritmo Greedy se requiere transportar 400 cajas y se obtiene la respuesta en un tiempo máximo de 30 segundos.Para el  Las repercusiones de este tipo de algoritmos para las empresas dedicadas a la logística son favorables, ya que al ser menor el tiempo de respuesta, el consumo de energía eléctrica es menor lo cual beneficia a la empresa a pagar menos el consumo de energía eléctrica y a la vez ayuda al medio ambiente en reducir las emisiones de carbono.
