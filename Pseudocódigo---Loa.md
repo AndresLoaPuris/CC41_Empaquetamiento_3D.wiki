@@ -7,7 +7,7 @@
         shapes[0][index] = 0
     END
 
-    FOR index TO (1, SIZE(shapes)) DO
+    FOR index TO (0, SIZE(shapes)) DO
         candidates : ARRAY
 
         IF SIZE(solutions) == 0 THEN
